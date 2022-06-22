@@ -1,6 +1,6 @@
 Welcome to the FireStarter wiki!
 <br>
-Click on the sidebar that matches your operating system to the right, or choose from below
+Click on the link below that matches your operating system. Then once you have followed those direction, click on The Discord Bot Link at the bottom
 <br>
 
 # [Windows](https://github.com/CherryYeti/FireStarter/wiki/Windows)

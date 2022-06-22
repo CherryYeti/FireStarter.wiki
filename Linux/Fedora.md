@@ -18,3 +18,7 @@ Java 17: `/usr/lib/jvm/java-17-openjdk-17.\*.x86_64/bin/java`
 `cd Firestarter`
 <br>
 `npm i`
+
+### Next Steps
+- [Set up Discord bot](https://github.com/CherryYeti/Firestarter/wiki/discord)
+- [Running the bot](https://github.com/CherryYeti/Firestarter/wiki/Running)

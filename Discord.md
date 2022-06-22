@@ -15,3 +15,6 @@
 14. Select which server you want to add it to
 15. Once the bot is added, right click the server icon and select the Copy ID option
 16. Paste the copied id into the GuildID object in the config.json file 
+
+### Next Steps
+- [Running the bot](https://github.com/CherryYeti/Firestarter/wiki/Running)

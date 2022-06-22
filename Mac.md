@@ -25,3 +25,7 @@ Unzip the file
 Open the folder in the terminal
 <br>
 Type `npm i`
+
+### Next Steps
+- [Set up Discord bot](https://github.com/CherryYeti/Firestarter/wiki/discord)
+- [Running the bot](https://github.com/CherryYeti/Firestarter/wiki/Running)
