@@ -10,6 +10,7 @@ Click on the sidebar that matches your operating system to the right, or choose 
 
 <br>
 
+
 # Linux
 
 ## [Debian(Ubuntu)](https://github.com/CherryYeti/FireStarter/wiki/Debian-(Ubuntu))
@@ -19,3 +20,7 @@ Click on the sidebar that matches your operating system to the right, or choose 
 ## [Fedora](https://github.com/CherryYeti/FireStarter/wiki/Fedora)
 
 ## [OpenSuse](https://github.com/CherryYeti/FireStarter/wiki/OpenSuse)
+<br>
+
+# [Discord Bot](https://github.com/CherryYeti/Firestarter/wiki/Discord)
+<br>
